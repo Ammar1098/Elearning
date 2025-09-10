@@ -1,0 +1,117 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1, minimum-scale=1, target-densitydpi=device-dpi" >
+    <title>Blogs : Custom Elearning Content</title>
+      <link rel="icon" type="image/png" href="{% static 'images/cropped-favicon-192x192.png' %}">
+      <link rel="stylesheet" href="{% static 'css/font-awesome.css' %}">
+      <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+      <link rel="stylesheet" href="{% static 'css/slick.css' %}">
+      <link rel="stylesheet" href="{% static 'css/magnific-popup.css' %}">
+      <link rel="stylesheet" href="{% static 'css/nice-select.css' %}">
+      <link rel="stylesheet" href="{% static 'css/spacing.css' %}">
+      <link rel="stylesheet" href="{% static 'css/style.css' %}">
+      <link rel="stylesheet" href="{% static 'css/responsive.css' %}">
+      <link rel="stylesheet" href="{% static 'css/contis-icon.css' %}">
+  </head>
+
+  <body>
+    <!--============================
+        PRELOADER START
+    ==============================-->
+    <div class="preloader_container" id="preloader">
+      <div class="spinner"></div>
+    </div>
+    <!--============================
+        PRELOADER END
+    ==============================-->
+
+    <!--============================
+        MAIN MANU START
+    ==============================-->
+    {% include "navbar.html" %}
+    <!--============================
+        MAIN MANU END
+    ==============================-->
+
+    <!--============================
+        BLOG START
+    ==============================-->
+    <section class="tf__blog pt_165 mb_200">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-8 m-auto">
+            <div class="tf__common_heading pb_20">
+              <h2 class="tf__common_heading_color">Latest blog post</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tf__blog_iteam pt_60">
+        <div class="container">
+          <div class="row d-flex flex-wrap justify-content-between mb-4">
+            <div class="col-xl-8 col-lg-8"></div>
+          </div>
+          <div class="row">
+            {% for blog in blogs %}
+            <div class="col-xl-4 col-md-6">
+              <div class="tf__single_blog mb-5">
+                <div class="tf__single_blog_img">
+                  <a href="{% url 'blogdetails' blog.id %}">
+                    {% if blog.image %}
+                      <img src="{{ blog.image.url }}" alt="{{ blog.title }}" class="img-fluid w-100">
+                    {% else %}
+                      <img src="{% static 'images/default-blog.png' %}" alt="default blog" class="img-fluid w-100">
+                    {% endif %}
+                  </a>
+                </div>
+                <div class="tf__single_blog_text">
+                  <ul class="d-flex flex-wrap">
+                    <li>{{ blog.created_at|date:"M d, Y" }}</li>
+                    <li>{{ blog.read_time|default:"5" }} min</li>
+                    <li>{{ blog.author|default:"Admin" }}</li>
+                  </ul>
+
+                  <a href="{% url 'blogdetails' blog.id %}" class="tf__single_blog_heading">
+                    {{ blog.title }}
+                  </a>
+
+                  <!-- SHORT EXCERPT (plain text; strips HTML and truncates) -->
+                  <p class="tf__single_blog_excerpt">
+                    {{ blog.content|striptags|truncatechars:180 }}
+                  </p>
+
+                  <p>
+                    <a href="{% url 'blogdetails' blog.id %}" class="tf__single_blog_link">Case Study</a>
+                    <a href="{% url 'blogdetails' blog.id %}" class="tf__single_blog_link">Elearning</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--============================
+        BLOG END
+    ==============================-->
+
+    <!--============================
+        FOOTER START
+    ==============================-->
+    {% include "footer.html" %}
+    <!--============================
+        FOOTER END
+    ==============================-->
+
+    <!--jquery library js-->
+    <script src="{% static 'js/plugin.js' %}"></script>
+    <!--main js-->
+    <script src="{% static 'js/main.js' %}"></script>
+  </body>
+</html>

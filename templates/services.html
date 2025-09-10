@@ -1,0 +1,286 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1, minimum-scale=1, target-densitydpi=device-dpi" >
+    <title>Complete E-Learning Solutions for Every Learner - Garage Productions</title>
+    <link rel="icon" type="image/png" href="{% static 'images/favicon.jpg' %}">
+    <link rel="stylesheet" href="{% static 'css/font-awesome.css' %}">
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/slick.css' %}">
+    <link rel="stylesheet" href="{% static 'css/magnific-popup.css' %}">
+    <link rel="stylesheet" href="{% static 'css/nice-select.css' %}">
+    <link rel="stylesheet" href="{% static 'css/spacing.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/responsive.css' %}">
+    <link rel="stylesheet" href="{% static 'css/contis-icon.css' %}">
+  </head>
+
+  <body>
+    <!--============================
+        PRELOADER START
+    ==============================-->
+    <div class="preloader_container" id="preloader">
+      <div class="spinner"></div>
+    </div>
+    <!--============================
+        PRELOADER END
+    ==============================-->
+
+
+    <!--============================
+        MAIN MANU START
+    ==============================-->
+    {% include "navbar.html" %}
+    <!--============================
+        MAIN MANU END
+    ==============================-->
+
+    <!--============================
+        FEATURES START
+    ==============================-->
+    <section class="tf__features pt_165">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-8 col-md-8 m-auto">
+            <div class="tf__common_heading pb_15">
+              <h2 class="tf__common_heading_color">
+                Transform learning with our eLearning solutions.
+              </h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tf__main_features pt_75">
+        <div class="container">
+          <div class="row">
+            <div class="col-xl-4 col-md-6">
+              <div class="tf__single_service tf__single_benifit mb-4">
+                <span><i class="ca-icon-message-fast"></i></span>
+                <a href="{% url "contentdevelopment" %}">Content Development</a>
+                <p>
+                  The process of crafting content begins by gauging the learning objectives to customize the curricula to your specific needs. We understand how unique the goals and subject areas are for every educational institution. This is followed by the careful curation of a curriculum that aligns with industry standards that consists of text-based content, multimedia elements, case studies, interactive activities, and real-world examples.
+                </p>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6">
+              <div class="tf__single_service tf__single_benifit mb-4">
+                <span><i class="ca-icon-hero"></i></span>
+                <a href="{% url "InstructionalDesign" %}">Instructional Design</a>
+                <p>
+                  Not only do we ask for your specific instructional design preferences but we also offer suggestions for the design that would help optimize understanding. We also ensure that the curriculum is chunked with the entirety of the subject matter. Integration of visuals, multimedia elements, and interactive components is done in a manner which is relevant, and helps enhance the learning experience.
+                </p>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6">
+              <div class="tf__single_service tf__single_benifit mb-4">
+                <span><i class="ca-icon-mingcute_brain"></i></span>
+                <a href="{% url "MultimediaIntegration" %}">Multimedia Integration</a>
+                <p>
+                  The power of visual and interactive elements is not undermined when it comes to fostering engagement, and promoting knowledge retention. Our multimedia specialists utilize cutting-edge technologies to create captivating and immersive e-learning experiences. Visual design plays an immense role in the creation of visually appealing graphics, animations, and illustrations that correspond with the content to enhance understanding.
+                </p>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6">
+              <div class="tf__single_service tf__single_benifit mb-4">
+                <span><i class="ca-icon-chat-paste-go"></i></span>
+                <a href="{% url "AssessmentEvalution" %}">Assessment Evalution</a>
+                <p>
+                 Measuring learner progress and understanding is achieved using tools designed to help you effectively gauge a holistic view of the learners’ skills. The assessments vary from multiple choice, true/false, fill-in-the-blank to real-life scenario-based assessments, virtual simulations, or gamified elements. We provide comprehensive data analysis to track learner performance, identify trends, and gain insights into the effectiveness of your e-learning initiatives.
+                </p>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6">
+              <div class="tf__single_service tf__single_benifit mb-4">
+                <span><i class="ca-icon-edit-pen"></i></span>
+                <a href="{% url "LMSIntegration" %}">LMS Integration</a>
+                <p>
+                  Integration of the e-learning content into a Learning Management System (LMS) helps streamline the learning process and provides a centralized platform for learners. By integrating with an LMS, you can efficiently manage and monitor your e-learning initiatives, maximizing their impact. Once the curriculum is finalized, we provide support in implementing the curriculum within your learning management system (LMS) or e-learning platform.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--============================
+        FEATURES END
+    ==============================-->
+
+    <!--============================
+        WORK PROCESS START
+    ==============================-->
+     <section class="tf__work_process pt_100 pb_240">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-8 m-auto">
+            <div class="tf__common_heading">
+              <h6>WORKING PROCESS</h6>
+              <h2 class="tf__common_heading_color">How Garage Productions Works</h2>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-xl-5 col-lg-6 m-auto">
+            <div class="tf__work_process_img">
+              <img
+                src="{% static 'images/work_img-1.jpg' %}"
+                alt="process"
+                class="img-fluid w-100" >
+            </div>
+          </div>
+          <div class="col-xl-4 col-lg-5 mx-auto">
+            <div class="tf__process_accordion">
+              <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingOne01">
+                    <button
+                      class="accordion-button tf__process_accordion_btn"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseOne01"
+                      aria-expanded="true"
+                      aria-controls="collapseOne01"
+                    >
+                      <span>1</span>
+                      Discovery & Needs Analysis
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseOne01"
+                    class="accordion-collapse collapse show"
+                    aria-labelledby="headingOne01"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <p>
+                        We begin by understanding your training goals, audience, and challenges to design a tailored learning plan.
+                      </p>
+                      <a href="#" class="tf__common_btn tf__accrodian_link"
+                        >Get Started
+                        <i class="fa-regular fa-arrow-right-long"></i
+                      ></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingTwo02">
+                    <button
+                      class="accordion-button collapsed tf__process_accordion_btn"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseTwo02"
+                      aria-expanded="false"
+                      aria-controls="collapseTwo02"
+                    >
+                      <span>2</span>
+                      Content Creation & Design
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseTwo02"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingTwo02"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <p>
+                        Our team develops engaging and interactive content using cutting-edge instructional design techniques.
+                      </p>
+                      <a href="#" class="tf__common_btn tf__accrodian_link"
+                        >Get Started<i
+                          class="fa-regular fa-arrow-right-long"
+                        ></i
+                      ></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingThree03">
+                    <button
+                      class="accordion-button collapsed tf__process_accordion_btn"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseThree03"
+                      aria-expanded="false"
+                      aria-controls="collapseThree03"
+                    >
+                      <span>3</span>
+                      Integration & Testing
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseThree03"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingThree03"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <p>
+                        We seamlessly integrate the content into your LMS and ensure everything functions flawlessly.
+                      </p>
+                      <a href="#" class="tf__common_btn tf__accrodian_link"
+                        >Get Started<i
+                          class="fa-regular fa-arrow-right-long"
+                        ></i
+                      ></a>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingFour04">
+                    <button
+                      class="accordion-button collapsed tf__process_accordion_btn"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseFour04"
+                      aria-expanded="false"
+                      aria-controls="collapseFour04"
+                    >
+                      <span>4</span>
+                      Deployment & Support
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseFour04"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingFour04"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <p>
+                        Finally, we launch your training program and provide continuous support for long-term success.
+                      </p>
+                      <a href="#" class="tf__common_btn tf__accrodian_link"
+                        >Get Started<i
+                          class="fa-regular fa-arrow-right-long"
+                        ></i
+                      ></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a
+              href="https://www.youtube.com/watch?v=LzxqHB5z9fc"
+              class="tf__common_btn play_btn"
+              >How It Works <i class="fa-sharp fa-regular fa-circle-play"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--============================
+        WORK PROCESS END
+    ==============================-->
+    
+    {% include "footer.html" %}
+    <!--jquery library js-->
+    <script src="{% static 'js/plugin.js' %}"></script>
+    <!--main js-->
+    <script src="{% static 'js/main.js' %}"></script>
+  </body>
+</html>
