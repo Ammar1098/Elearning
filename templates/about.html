@@ -149,43 +149,36 @@
     <!--============================
         TEAM START
     ==============================-->
-    <section class="tf__team pb_95">
+    <section class="tf__team pb_95" style="padding-top:0; margin-top:-150px;">
       <div class="container">
         <div class="row">
-          <div class="custom-col">
-            <div class="tf__blog_details_left">
-              <div class="tf__blog_details_left_img">
-                <img
-                  src="{% static 'images/About-garage.png' %}"
-                  alt="blog"
-                  style="width: 75%; height: 800px !important; object-fit: contain; display: block; margin: 0 auto;"
-                />
-              </div>
+          <div class="col-12 mb-4">              <!-- small gap under image -->
+            <div class="timeline-wrapper">
+              <img src="{% static 'images/About-garage.png' %}" alt="Our ongoing journey timeline" class="timeline-img">
             </div>
           </div>
         </div>
-     </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-          <div class="col-xl-6 col-lg-6 mx-auto">
+
+        <!-- Row 2: text block -->
+        <div class="row">
+          <div class="col-xl-12 col-lg-8 mx-auto">
             <div class="tf__common_heading tf__common_heading2">
               <h6>Join the Success</h6>
-              <h2 class="tf__common_heading_color">
-                OUR ONGOING JOURNEY
-              </h2>
+              <h2 class="tf__common_heading_color">OUR ONGOING JOURNEY</h2>
               <p>
                 We are a small, but growing team. Our expertise includes growth
                 marketing, design, software development, and product management.
               </p>
-              <a href="{% url "contact" %}" class="tf__common_btn"
-                >Join us<i
-                  class="fa-regular fa-arrow-right-long"
-                  aria-hidden="true"
-                ></i
-              ></a>
+              <a href="{% url 'contact' %}" class="tf__common_btn">
+                Join us <i class="fa-regular fa-arrow-right-long" aria-hidden="true"></i>
+              </a>
             </div>
           </div>
         </div>
+
       </div>
     </section>
+
     <!--============================
         TEAM END
     ==============================-->

@@ -223,6 +223,30 @@
         height: 373px;
     }
 
+    /* responsive.css */
+    @media (max-width: 576px) {
+    .about-timeline-img {
+        width: 100%;      /* fit to screen */
+        height: auto;
+    }
+    }
+
+    /* tighten the space above the timeline section */
+    .tf__team{
+    padding-top: 16px !important;   /* was likely large in the theme */
+    margin-top: 0 !important;
+    }
+
+    /* make sure nothing inside adds extra top space */
+    .tf__team .container{ padding-top: 0 !important; }
+    .timeline-wrapper{ margin-top: 0 !important; }
+
+    /* if the previous section has huge bottom padding, trim it on the page */
+    section + .tf__team{ margin-top: 0 !important; }
+
+
+
+
     /*==============================
     ABOUT END
     ===============================*/
