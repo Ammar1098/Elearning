@@ -21,7 +21,7 @@
                   <div class="tf__unlock_text">
                     <div class="tf__common_heading tf__unlock_heading">
                       <h6>UNLOCK THE POWER</h6>
-                      <h2>Stop wasting time & resources on ineffective Learning.</h2>
+                      <h2>Accelerate growth with impactful learning experiences.</h2>
                     </div>
                     <ul class="d-flex">
                       <li>Scalable solutions for corporates & institutions</li>
@@ -33,7 +33,7 @@
                   class="col-xl-4 col-sm-4 col-md-4 col-lg-4 m-auto d-flex justify-content-end"
                 >
                   <div class="tf__unlock_btn">
-                    <a href="#" class="tf__common_btn"
+                    <a href="{% url "contact" %}"  class="tf__common_btn"
                       >Get Started Today
                       <i class="fa-regular fa-arrow-right-long"></i
                     ></a>
@@ -59,7 +59,7 @@
                     <a href="https://www.facebook.com/GarageProductions.in/?fref=ts"><i class="fa-brands fa-facebook"></i></a>
                   </li>
                   <li>
-                    <a href="https://www.instagram.com/garage.productions/"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.instagram.com/garageacademy_/"><i class="fa-brands fa-instagram"></i></a>
                   </li>
                   <li>
                     <a href="https://www.linkedin.com/company/garage-productions/"><i class="fa-brands fa-linkedin"></i></a>
@@ -75,25 +75,23 @@
             <div class="tf__quick_link">
               <h5>Services</h5>
               <ul>
-                <li><a href="#">Content Development</a></li>
-                <li><a href="#">Instructional Design</a></li>
-                <li><a href="#">Multimedia Integration</a></li>
-                <li><a href="#">Assessment Evaluation</a></li>
-                <li><a href="#">Localization & Translation</a></li>
-                <li><a href="#"></a></li>
-                <li><a href="#"></a></li>
-                <li><a href="#"></a></li>
+                <li><a href="{% url "contentdevelopment" %}" >Content Development</a></li>
+                <li><a href="{% url "InstructionalDesign" %}" >Instructional Design</a></li>
+                <li><a href="{% url "MultimediaIntegration" %}" >Multimedia Integration</a></li>
+                <li><a href="{% url "AssessmentEvalution" %}" >Assessment Evaluation</a></li>
+                <li><a href="{% url "LMSIntegration" %}" >LMS Integration</a></li>
               </ul>
             </div>
           </div>
           <div class="col-xl-2 col-sm-6 col-md-3">
             <div class="tf__quick_link tf__quick_link_sm">
-              <h5>Useful Links</h5>
+              <h5>Company</h5>
               <ul>
-                <li><a href="#">Voiceover Artists</a></li>
-                <li><a href="#">eLearning Development </a></li>
-                <li><a href="#">Multilingual Voiceover</a></li>
-                <li><a href="#"> Website Development</a></li>
+                <li><a href="{% url "about" %}">About Us</a></li>
+                <li><a href="{% url "services" %}">Services </a></li>
+                <li><a href="{% url "career" %}">Career</a></li>
+                <li><a href="{% url "blogs" %}">Blogs</a></li>
+                <li><a href="{% url "contact" %}">Contact Us</a></li>
               </ul>
             </div>
           </div>
@@ -101,20 +99,8 @@
             <div class="tf__quick_link tf__quick_link_sm">
               <h5>RESOURCES</h5>
               <ul>
-                <li><a href="#">Success Stories</a></li>
-                <li><a href="#">Career</a></li>
-                <li><a href="#">Case Studies</a></li>
-                <li><a href="#">Blog</a></li>
+                <li><a href="{% url 'index' %}#success-stories">Success Stories</a></li>
               </ul>
-            </div>
-          </div>
-          <div class="col-xl-4 col-md-12 mx-auto">
-            <div class="tf__address tf__quick_link_sm tf__address_md">
-              <h5>Suscribe Our NewsLetter</h5>
-              <div class="tf__footer_singup">
-                <input type="text" placeholder="you@domain.com" >
-                <a href="#" class="tf__footer_singup_link">Send</a>
-              </div>
             </div>
           </div>
         </div>
@@ -125,11 +111,9 @@
             >
               <p>© 2025 Garage Productions Private Limited. All Rights Reserved</p>
               <ul class="d-flex flex-wrap">
-                <li><a href="#">saurabh@garageproductions.in</a></li>
-                <li><a href="#">anjali@garageproductions.in</a></li>
-                <li><a href="#">+91-9910052499</a></li>
-                <li><a href="#">Sitemap</a></li>
-               
+                <li><a href="mailto:saurabh@garageproductions.in">saurabh@garageproductions.in</a></li>
+                <li><a href="mailto:anjali@garageproductions.in">anjali@garageproductions.in</a></li>
+                <li><a href="tel:+919910052499">+91-9910052499</a></li>               
               </ul>
             </div>
           </div>

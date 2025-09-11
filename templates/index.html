@@ -39,26 +39,31 @@
         <div class="row">
           <div class="col-xl-7 m-auto">
             <div class="tf__banner_text">
-              <h6>GARAGE PRODUCTIONS MAKES LEARNING SMART & ENGAGING</h6>
+              <h6>GARAGE ELEARNING MAKES LEARNING SMART & ENGAGING</h6>
               <h1>Learning 10x faster</h1>
               <p>
                 Give learners an immersive, structured experience they’ll love and return to.
                 <br>
                 Join the #1 hub for eLearning content development
               </p>
-              <a href="#" class="tf__common_btn"
+              <a href="{% url "contact" %}" class="tf__common_btn"
                 >Let's Talk<i class="fa-regular fa-arrow-right-long"></i
               ></a>
             </div>
           </div>
         </div>
         <div class="row">
-          <div class="col-xl-10 m-auto">
+          <div class="col-xl-8 m-auto">
             <div class="tf__banner_img">
-              <img src="{% static 'images/banner_img.png' %}" alt="banner img" class="img-fluid w-100">
+              <!-- Replace image with video -->
+              <video class="img-fluid w-100" controls autoplay muted loop>
+                <source src="{% static 'videos/CBC_SHOWREEL_GARAGE.mp4' %}" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
             </div>
           </div>
         </div>
+
       </div>
     </section>
     <!--============================
@@ -78,54 +83,180 @@
               </div>
             </div>
           </div>
+          
           <div class="row justify-content-between mt-4">
-            <div class="col-xl-2 col-sm-6 col-md-4">
-              <a href="#" class="tf__brand_img">
-                <img
-                  src="{% static 'images/1.png' %}"
-                  alt="brand name"
-                  class="img-fluid w-100" >
-              </a>
-            </div>
-            <div class="col-xl-2 col-sm-6">
-              <a href="#" class="tf__brand_img">
-                <img
-                  src="{% static 'images/2.png' %}"
-                  alt="brand name"
-                  class="img-fluid w-100" >
-              </a>
-            </div>
-            <div class="col-xl-2 col-sm-6">
-              <a href="#" class="tf__brand_img">
-                <img
-                  src="{% static 'images/3.png' %}"
-                  alt="brand name"
-                  class="img-fluid w-100" >
-              </a>
-            </div>
-            <div class="col-xl-2 col-sm-6">
-              <a href="#" class="tf__brand_img">
-                <img
-                  src="{% static 'images/4.png' %}"
-                  alt="brand name"
-                  class="img-fluid w-100" >
-              </a>
-            </div>
-            <div class="col-xl-2 col-sm-6">
-              <a href="#" class="tf__brand_img">
-                <img
-                  src="{% static 'images/5.png' %}"
-                  alt="brand name"
-                  class="img-fluid w-100" >
-              </a>
-            </div>
-            <div class="col-xl-2 col-sm-6">
-              <a href="#" class="tf__brand_img">
-                <img
-                  src="{% static 'images/6.png' %}"
-                  alt="brand name"
-                  class="img-fluid w-100" >
-              </a>
+            <div class="partner-carousel">
+              <div class="col-xl-2 col-sm-6 col-md-4">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/1.png' %}"
+                    alt="brand name"
+                    class="img-fluid w-100" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/2.png' %}"
+                    alt="brand name"
+                    class="img-fluid w-100" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/3.png' %}"
+                    alt="brand name"
+                    class="img-fluid w-100" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/4.png' %}"
+                    alt="brand name"
+                    class="img-fluid w-100" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/5.png' %}"
+                    alt="brand name"
+                    class="img-fluid w-100" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/6.png' %}"
+                    alt="brand name"
+                    class="img-fluid w-100" >
+                </a>
+              </div><br><br>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/CBC-garage.png' %}"
+                    alt="CBC/Garage-CBC"
+                    class="img-fluid w-100" >
+                </a>
+              </div><br><br>
+
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/CDTI_Logo_2-garage.png' %}"
+                    alt="CDTI/Garage-CDTI/Garage"
+                    class="img-fluid w-25" >
+                </a>
+              </div>
+
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/CRPF-garage.png' %}"
+                    alt="CRPF/Garage-CRPF/Garage"
+                    class="img-fluid w-25" >
+                </a>
+              </div>
+
+              <div class="col-xl-4 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/CDTI-Garage.png' %}"
+                    alt="CDTI/Garage/Logo"
+                    class="img-fluid w-25" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/HP-Forest-Academy-garage.png' %}"
+                    alt="HP-Forest/Academy-Garage"
+                    class="img-fluid w-50">
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/IOB-garage.png' %}"
+                    alt="IOB/Garage"
+                    class="img-fluid w-75" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6 col-md-4">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/Karmayogi-Bharat-garage.png' %}"
+                    alt="Karmayogi/garage-Bharat"
+                    class="img-fluid w-75" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/Kundal-Academy-garage.png' %}"
+                    alt="images/Kundal-Academy-garage.png"
+                    class="img-fluid w-50" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/Ministry_of_Power_India_garage.png' %}"
+                    alt="Ministry_of_Power_India_garage"
+                    class="img-fluid w-50" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/neriwalam-garage.png' %}"
+                    alt="Neriwalam/garage"
+                    class="img-fluid w-25" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/NIUA-garage.png' %}"
+                    alt="NIUA/Garage-NIUA"
+                    class="img-fluid w-50" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6 col-md-4">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/NPTI-garage.png' %}"
+                    alt="NPTI/Garage"
+                    class="img-fluid w-50" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/NULP-garage.png' %}"
+                    alt="NULP/Garage"
+                    class="img-fluid w-50" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/yil-garage.png' %}"
+                    alt="YIL/Garage"
+                    class="img-fluid w-25" >
+                </a>
+              </div>
+              <div class="col-xl-2 col-sm-6">
+                <a href="#" class="tf__brand_img">
+                  <img
+                    src="{% static 'images/YITM-garage.png' %}"
+                    alt="YITM/Garage"
+                    class="img-fluid w-25" >
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -135,8 +266,8 @@
           <div class="row">
             <div class="col-xl-8 col-md-8 m-auto">
               <div class="tf__common_heading">
-                <h6><span>GARAGE PRODUCTIONS</span> HELPS YOU BUILD TRANSFORMATIVE LEARNING</h6>
-                <h2>Experience the full power of eLearning development</h2>
+                <h6><span>GARAGE ELEARNING</span> HELPS YOU BUILD TRANSFORMATIVE LEARNING</h6>
+                <h2>Experience the power of eLearning development</h2>
               </div>
             </div>
           </div>
@@ -148,9 +279,9 @@
                     <span><i class="ca-icon-edit-pen"></i></span>
                     <a
                       class="tf__single_service_link"
-                      href="#"
-                    >eLearning Content Development</a>
-                    <p>Courses aligned with learning goals and industry standards.</p>
+                      href="{% url "contentdevelopment" %}"
+                    >Content Development</a>
+                    <p>Courses aligned with learning goals and industry <br>standards.</p>
                   </div>
                 </div>
                 <div class="col-xl-4 col-md-6 mb-4">
@@ -158,7 +289,7 @@
                     <span><i class="ca-icon-bag"></i></span>
                     <a
                       class="tf__single_service_link"
-                      href="#"
+                      href="{% url "InstructionalDesign" %}"
                       >Instructional Design</a>
                     <p>Innovative design strategies to maximize engagement and retention.</p>
                   </div>
@@ -168,7 +299,7 @@
                     <span><i class="ca-icon-document"></i></span>
                     <a
                       class="tf__single_service_link"
-                      href="#"
+                      href="{% url "MultimediaIntegration" %}"
                       >Multimedia Integration</a
                     >
                     <p>Videos, animations, and simulations for immersive learning.</p>
@@ -179,7 +310,7 @@
                     <span><i class="ca-icon-bookmark"></i></span>
                     <a
                       class="tf__single_service_link"
-                      href="#"
+                      href="{% url "AssessmentEvalution" %}"
                       >Assessments & Evaluation</a
                     >
                     <p>From simulations, track and improve learner outcomes.</p>
@@ -190,21 +321,10 @@
                     <span><i class="ca-icon-ticket-star"></i></span>
                     <a
                       class="tf__single_service_link"
-                      href="#"
+                      href="{% url "LMSIntegration" %}"
                       >LMS Integration</a
                     >
                     <p>Seamless deployment, tracking, and reporting in your preferred LMS.</p>
-                  </div>
-                </div>
-                <div class="col-xl-4 col-md-6 mb-4">
-                  <div class="tf__single_service">
-                    <span><i class="ca-icon-graph"></i></span>
-                    <a
-                      class="tf__single_service_link"
-                      href="#"
-                      >Localization & Voiceovers</a
-                    >
-                    <p>Multilingual content and professional narrations for global impact.</p>
                   </div>
                 </div>
               </div>
@@ -218,10 +338,10 @@
                     class="img-fluid w-100" >
                 </div>
                 <a href="#" class="tf__single_service_right_heading"
-                  >Choose Garage Productions & Transform Learning</a
+                  >Choose Garage Elearning & Transform Learning</a
                 >
-                <p>Engaging,Customized eLearning Solutions</p>
-                <a href="#" class="tf__common_btn"
+                <p>Engaging, Customized eLearning Solutions</p>
+                <a href="{% url "contact" %}" class="tf__common_btn"
                   >Let's Connect
                   <i class="fa-regular fa-arrow-right-long"></i
                 ></a>
@@ -244,7 +364,7 @@
           <div class="col-xl-8 m-auto">
             <div class="tf__common_heading">
               <h6>WORKING PROCESS</h6>
-              <h2 class="tf__common_heading_color">How Garage Productions Works</h2>
+              <h2 class="tf__common_heading_color">Our Development Strategy</h2>
             </div>
           </div>
         </div>
@@ -284,7 +404,7 @@
                       <p>
                         We begin by understanding your training goals, audience, and challenges to design a tailored learning plan.
                       </p>
-                      <a href="#" class="tf__common_btn tf__accrodian_link"
+                      <a href="{% url "contact" %}" class="tf__common_btn tf__accrodian_link"
                         >Get Started
                         <i class="fa-regular fa-arrow-right-long"></i
                       ></a>
@@ -315,7 +435,7 @@
                       <p>
                         Our team develops engaging and interactive content using cutting-edge instructional design techniques.
                       </p>
-                      <a href="#" class="tf__common_btn tf__accrodian_link"
+                      <a href="{% url "contact" %}" class="tf__common_btn tf__accrodian_link"
                         >Get Started<i
                           class="fa-regular fa-arrow-right-long"
                         ></i
@@ -347,7 +467,7 @@
                       <p>
                         We seamlessly integrate the content into your LMS and ensure everything functions flawlessly.
                       </p>
-                      <a href="#" class="tf__common_btn tf__accrodian_link"
+                      <a href="{% url "contact" %}" class="tf__common_btn tf__accrodian_link"
                         >Get Started<i
                           class="fa-regular fa-arrow-right-long"
                         ></i
@@ -379,7 +499,7 @@
                       <p>
                         Finally, we launch your training program and provide continuous support for long-term success.
                       </p>
-                      <a href="#" class="tf__common_btn tf__accrodian_link"
+                      <a href="{% url "contact" %}" class="tf__common_btn tf__accrodian_link"
                         >Get Started<i
                           class="fa-regular fa-arrow-right-long"
                         ></i
@@ -401,7 +521,7 @@
             <div class="tf__counter mt_75">
               <div class="tf__counter_text">
                 <h2><span class="counter">10,000</span>+</h2>
-                <h4>Learners & Professionals Empowered by Garage Productions</h4>
+                <h4>Learners & Professionals Empowered by Garage Elearning</h4>
               </div>
               <div class="tf__counter_img">
                 <img src="{% static 'images/counter_img.png' %}" alt="counter" class="img-fluid w-100">
@@ -423,7 +543,7 @@
     <div class="row">
       <div class="col-xl-8 col-md-8 m-auto">
         <div class="tf__common_heading">
-          <h6><span>Garage Productions</span> Helps You Transform Learning</h6>
+          <h6><span>GARAGE ELEARNING</span> Helps You Transform Learning</h6>
           <h2 class="tf__common_heading_color">Insights & Innovation's</h2>
         </div>
       </div>
@@ -443,7 +563,7 @@
               In the ever-evolving landscape of education, the debate between traditional learning and eLearning has taken center stage. 
               As technology continues to...
             </p><br>
-            <a href="#" class="tf__common_btn">Read More
+            <a href="{% url "blogs" %}" class="tf__common_btn">Read More
               <i class="fa-regular fa-arrow-right-long"></i>
             </a>
           </div>
@@ -465,7 +585,7 @@
               <p>
                 The field of instructional design is constantly evolving, driven by technological advancements and changing learner needs.
               </p>
-              <a href="#" class="tf__common_btn tf__common_btn2">Read More
+              <a href="{% url "blogs" %}"  class="tf__common_btn tf__common_btn2">Read More
                 <i class="fa-regular fa-arrow-right-long"></i>
               </a>
             </div>
@@ -482,7 +602,7 @@
               <p>
                 In the rapidly evolving landscape of digital education, staying abreast of the latest trends is essential for corporate bodies, government..
               </p>
-              <a href="#" class="tf__common_btn tf__common_btn2">Read More
+              <a href="{% url "blogs" %}"  class="tf__common_btn tf__common_btn2">Read More
                 <i class="fa-regular fa-arrow-right-long"></i>
               </a>
             </div>
@@ -501,7 +621,7 @@
     <!--============================
         TESTIMONIAL START
     ==============================-->
-    <section class="tf__testimonial pt_100 pb_100">
+    <section  id="success-stories" class="tf__testimonial pt_100 pb_100">
       <div class="container">
         <div class="row">
           <div class="col-xl-8 col-md-8 m-auto">
@@ -524,7 +644,7 @@
                 <div class="tf__testimonial_text">
                   <h4>Transforming Capacity Building with Digital Learning</h4>
                   <p>
-                    Garage Productions delivered engaging, interactive content that enhanced training programs and improved learning outcomes.
+                    Garage Elearning delivered engaging, interactive content that enhanced training programs and improved learning outcomes.
                   </p>
 
                   <div class="tf__calients_name">
@@ -545,7 +665,7 @@
                 <div class="tf__testimonial_text">
                   <h4>Scaling Urban Learning Nationwide</h4>
                   <p>
-                    Through innovative LMS integration and custom modules, Garage Productions helped us build a platform for continuous urban capacity development.
+                    Through innovative LMS integration and custom modules, Garage Elearning helped us build a platform for continuous urban capacity development.
                   </p>
 
                   <div class="tf__calients_name">
@@ -591,9 +711,8 @@
         <div class="row">
           <div class="col-xl-6 col-md-8 m-auto">
             <div class="tf__common_heading tf__faq_common_heading">
-              <h6>faq</h6>
               <h2 class="tf__common_heading_color">
-                Frequently asked question
+                FAQ
               </h2>
             </div>
           </div>
@@ -753,5 +872,41 @@
     <script src="{% static 'js/plugin.js' %}"></script>
     <!--main js-->
     <script src="{% static 'js/main.js' %}"></script>
+
+
+    <script>
+  $(function () {
+    var $carousel = $('.partner-carousel');
+
+    // add horizontal gap between slides
+    $carousel.on('init setPosition', function () {
+      $carousel.find('.slick-slide').css({ margin: '0 18px' });
+      $carousel.find('.slick-list').css({ margin: '0 -18px' });
+    });
+
+    $carousel.slick({
+      rows: 1,
+      variableWidth: true,
+      arrows: false,
+      dots: false,
+      infinite: true,
+      autoplay: true,
+      autoplaySpeed: 0,       // continuous scroll
+      speed: 5000,
+      cssEase: 'linear',
+      pauseOnHover: false,
+      pauseOnFocus: false,    // don't pause when a logo/anchor gets focus
+      draggable: false,       // disable mouse drag
+      swipe: false,           // disable touch swipe
+      touchMove: false        // prevent touch from halting motion
+      // (no slidesToShow when variableWidth=true)
+    });
+
+    // safety: if anything ever pauses, force resume
+    $carousel.on('touchstart mousedown mouseenter focus', function(){
+      $(this).slick('slickPlay');
+    });
+  });
+</script>
   </body>
 </html>

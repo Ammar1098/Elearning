@@ -46,7 +46,7 @@
                 Deliver customized eLearning experiences that engage, inspire, and transform.
                  Join the #1 partner for full-stack eLearning content and LMS solutions.
               </p>
-              <a href="#" class="tf__common_btn"
+              <a href="{% url "contact" %}" class="tf__common_btn"
                 >Let's Talk <i class="fa-regular fa-arrow-right-long"></i
               ></a>
             </div>
@@ -118,14 +118,6 @@
                   We’re not just another eLearning content provider that stops at delivering generic modules. 
                   Nor are we a production house limited to creating visually appealing but shallow content.
                 </p>
-                <a
-                  href="https://www.youtube.com/watch?v=B-ytMSuwbf8"
-                  class="tf__common_btn play_btn"
-                  >Sign up for free<i
-                    class="fa-sharp fa-regular fa-circle-play"
-                    aria-hidden="true"
-                  ></i
-                ></a>
               </div>
             </div>
             <div class="col-xl-6 m-auto tf__single_service_responsib">
@@ -133,14 +125,14 @@
                 <div class="col-xl-6 col-md-6">
                   <div class="tf__single_service tf__single_benifit mb-4">
                     <span><i class="ca-icon-slide-search"></i></span>
-                    <a href="use-cases-details.html">Our Vision</a>
+                    <a>Our Vision</a>
                     <p>To be a leading force in e-content development, transforming digital learning through innovation, creativity, and immersive experiences.</p>
                   </div>
                 </div>
                 <div class="col-xl-6 col-md-6">
                   <div class="tf__single_service tf__single_benifit">
                     <span><i class="ca-icon-document"></i></span>
-                    <a href="use-cases-details.html">Our Mission</a>
+                    <a>Our Mission</a>
                     <p>To design and deliver high-quality, engaging, and accessible e-learning solutions that empower institutions, educators, and learners worldwide.</p>
                   </div>
                 </div>
@@ -160,14 +152,19 @@
     <section class="tf__team pb_95">
       <div class="container">
         <div class="row">
-          <div class="col-xl-4 col-lg-5 mx-auto">
-            <div class="tf__team_img">
-              <img
-                src="{% static 'images/GC[1].png' %}"
-                alt="team img"
-                class="img-fluid w-100" >
+          <div class="custom-col">
+            <div class="tf__blog_details_left">
+              <div class="tf__blog_details_left_img">
+                <img
+                  src="{% static 'images/About-garage.png' %}"
+                  alt="blog"
+                  style="width: 75%; height: 800px !important; object-fit: contain; display: block; margin: 0 auto;"
+                />
+              </div>
             </div>
           </div>
+        </div>
+     </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
           <div class="col-xl-6 col-lg-6 mx-auto">
             <div class="tf__common_heading tf__common_heading2">
               <h6>Join the Success</h6>
@@ -178,7 +175,7 @@
                 We are a small, but growing team. Our expertise includes growth
                 marketing, design, software development, and product management.
               </p>
-              <a href="#" class="tf__common_btn"
+              <a href="{% url "contact" %}" class="tf__common_btn"
                 >Join us<i
                   class="fa-regular fa-arrow-right-long"
                   aria-hidden="true"
